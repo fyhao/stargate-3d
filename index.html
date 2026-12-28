@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0c1219" />
+    <link rel="icon" href="data:," />
+    <title>Stargate 3D · Threshold Expedition</title>
+    <script type="module" crossorigin src="./assets/index-DXLilpzR.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-core-iQjECAdn.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-webgpu-Cd1y8whZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-addons-DgUobBGO.js">
+    <link rel="modulepreload" crossorigin href="./assets/visuals-CdekXmxM.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DNMJ38gs.css">
+  </head>
+  <body>
+    <main id="game" aria-label="Threshold Expedition">
+      <canvas id="world" aria-label="3D exploration. Drag to look around. Press M to travel."></canvas>
+      <div id="transfer" role="status" hidden></div>
+      <div id="hud">
+        <div class="location">
+          <div class="crest" aria-hidden="true"><i></i></div>
+          <div>
+            <small id="sector"></small>
+            <h1 id="place"></h1>
+          </div>
+        </div>
+        <div class="bearing" aria-hidden="true">
+          <div class="compass"><div id="scale"></div></div>
+          <span id="needle"></span>
+        </div>
+        <nav aria-label="Game">
+          <button data-command="personnel" aria-label="Personnel">
+            <kbd>P</kbd><span id="watch">Personnel</span>
+          </button>
+          <button data-command="travel"><kbd>M</kbd>Travel</button>
+          <button data-command="pause" aria-label="Game menu"><span class="menu-icon"></span></button>
+        </nav>
+        <div id="match-board" aria-live="polite" hidden>
+          <span id="player-a"></span><strong id="tally"></strong><span id="player-b"></span>
+          <small id="innings"></small>
+        </div>
+        <div id="radio" hidden>
+          <small id="radio-line"></small><strong id="caller"></strong><span id="message"></span>
+        </div>
+        <div id="lock-on" hidden><span></span><small id="range"></small></div>
+        <div id="marker" hidden><span></span><small id="distance"></small></div>
+        <div id="guidance" hidden>
+          <small id="course"></small>
+          <div class="axis"><i id="drift"></i></div>
+        </div>
+        <div id="speech" hidden><strong id="speaker"></strong><span id="speech-text"></span></div>
+        <div class="survey">
+          <div class="survey-top"><small id="log">Field survey</small><span id="progress"></span></div>
+          <strong id="objective"></strong>
+        </div>
+        <div class="interact">
+          <div id="notice" role="status"></div>
+          <button id="talk" data-command="talk" hidden><kbd>T</kbd><span id="talk-prompt"></span></button>
+          <button id="action" data-command="use" hidden><kbd>E</kbd><span id="verb"></span></button>
+        </div>
+        <div class="controls">
+          <span id="feet"><kbd>WASD</kbd> Move <kbd>Shift</kbd> Run <kbd>E</kbd> Use</span>
+          <span id="driving" hidden><kbd>W / S</kbd> Drive <kbd>A / D</kbd> Steer</span>
+          <span id="flying" hidden><kbd>W / S</kbd> Thrust <kbd>A / D</kbd> Steer</span>
+          <span id="orbiting" hidden><kbd>Wheel</kbd> Zoom</span>
+          <span id="city-flight" hidden
+            ><kbd>W / S</kbd> Lift / land <kbd>I</kbd> Shield <kbd>G</kbd> Transport</span
+          >
+          <span id="looking"><kbd>Drag</kbd> Look</span>
+          <span id="aim-help" hidden><kbd>A / D</kbd> Aim <kbd>W / S</kbd> Power</span>
+          <button id="align" data-command="focus" hidden><kbd>F</kbd> Align</button>
+          <button id="recall" data-command="leave" hidden><kbd>X</kbd> Recall</button>
+          <button id="leave" data-command="leave" hidden><kbd>X</kbd> Leave</button>
+          <button id="view" data-command="view"><kbd>V</kbd> View</button>
+          <button id="crew" data-command="crew"><kbd>C</kbd> <span id="crewName"></span></button>
+        </div>
+        <div id="stick" aria-hidden="true"><span></span></div>
+      </div>
+      <div id="load" role="status">
+        <div class="crest large" aria-hidden="true"><i></i></div>
+        <small>Threshold Expedition</small>
+        <strong id="loading">Preparing station</strong>
+        <div class="track"><span id="bar"></span></div>
+        <button id="stop-wait" hidden>Stop waiting · Esc</button>
+        <a id="retry" href="?renderer=webgl" hidden>Restart with WebGL 2</a>
+      </div>
+      <dialog id="panel" aria-labelledby="title">
+        <div class="panel-top">
+          <small id="category"></small>
+          <button id="close" aria-label="Close">×</button>
+        </div>
+        <h2 id="title"></h2>
+        <div id="panel-body"></div>
+      </dialog>
+    </main>
+  </body>
+</html>

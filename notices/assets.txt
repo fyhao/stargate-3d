@@ -1,0 +1,45 @@
+Threshold Expedition | visual assets
+
+The player and crew use two clothed MakeHuman adaptations from the local ROAM
+Singapore (campervan3js) project. Thanks to Manuel Bastioni and the MakeHuman
+team and contributors for the base meshes, shapes, skin, hair and clothing.
+CC0 1.0 core and system assets
+https://static.makehumancommunity.org/about/license.html
+https://static.makehumancommunity.org/assets/assetpacks.html
+https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data
+
+The four vehicle meshes were exported from the local ROAM Singapore traffic
+coachwork designs. Field kit, station, ship and gate geometry are built in code.
+
+Upper body motion adapts walk 02_01 and jog 02_03 via ROAM Singapore.
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+Carnegie Mellon University, CMU Graphics Lab Motion Capture Database
+https://mocap.cs.cmu.edu/
+https://github.com/una-dinosauria/cmu-mocap/tree/09a07f54f3bbb58797325f009282d0b2048a2871/data/002
+
+Photographic material maps, outdoor illumination and rock scans by Poly Haven
+and its contributors. CC0 1.0. Maps were reduced and converted for local use.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Individual assets at https://polyhaven.com/a/ followed by their identifier
+bark_brown_01, blue_metal_plate, brushed_concrete_03, clean_asphalt,
+cliff_side, concrete_pavement, concrete_slab_wall, denim_fabric, grass_ground,
+gravelly_sand, hangar_concrete_floor, metal_plate, oak_veneer_01, red_bricks_02,
+red_sand, rock_face_03, rock_ground_02, rubber_tiles, moon_rock_01,
+rock_face_01, kloofendal_48d_partly_cloudy_puresky
+
+Planetary imagery
+Earth | NASA Blue Marble, NASA Goddard Space Flight Center
+https://science.nasa.gov/svs/blue-marble-a-seamless-image-mosaic-of-the-earth-wms/
+Cloud cover | NASA Earth Observatory, Blue Marble MODIS composite
+https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/
+Earth at night | NASA Earth Observatory, Black Marble 2016, NASA/NOAA VIIRS
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+Moon | NASA Goddard Scientific Visualization Studio, LROC, NASA/GSFC/Arizona State University
+https://svs.gsfc.nasa.gov/4720/
+These images are used for visual context. No endorsement is implied.
+
+Manrope and Barlow Condensed are packaged via Fontsource. SIL Open Font
+License 1.1. Their full license notices are included alongside this file.
+Three.js is distributed under the MIT License, included alongside this file.
