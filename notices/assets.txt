@@ -1,4 +1,4 @@
-Threshold Expedition | visual assets
+Stargate Explorer | visual assets
 
 The player and crew use two clothed MakeHuman adaptations from the local ROAM
 Singapore (campervan3js) project. Thanks to Manuel Bastioni and the MakeHuman
